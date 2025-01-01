@@ -1,0 +1,8 @@
+.button {
+  color: #333333;
+  padding: 8px;
+}
+
+.button:hover {
+  color: #000000;
+}

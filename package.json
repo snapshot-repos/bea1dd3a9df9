@@ -1,0 +1,11 @@
+{
+  "name": "project",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "build": "echo 'no-op build'"
+  },
+  "devDependencies": {
+    "prettier": "^3.3.3"
+  }
+}
